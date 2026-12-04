@@ -1,12 +1,9 @@
-Team and repository tags
-========================
+puppet-neutron
+==============
 
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-neutron.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-neutron.svg)
 
 <!-- Change things from this point on -->
-
-neutron
-=======
 
 #### Table of Contents
 
